@@ -15,6 +15,9 @@ prompt = ChatPromptTemplate.from_template(
 )
 
 # 3. The chain — pipe the prompt into the LLM using `|`
+# The pipe operator connects components. Data flows left to right — prompt fills in the topic, hands 
+# it to the LLM, LLM returns the answer. 
+# This is called LCEL (LangChain Expression Language) and every phase uses this same pattern.
 chain = prompt | llm
 
 # 4. Invoke it — fill in the placeholder, run the chain, get a response
